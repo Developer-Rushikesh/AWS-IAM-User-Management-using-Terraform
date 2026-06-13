@@ -1,0 +1,7 @@
+users:
+  - username: rushikesh
+    roles: [AmazonEC2FullAccess]
+  - username: mohan
+    roles: [AmazonS3FilesFullAccess,AmazonEC2FullAccess]
+  - username: kartik
+    roles: [AmazonVPCFullAccess]
